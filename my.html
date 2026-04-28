@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUTLAW BRAND | Official Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-image {
+            /* تعديل مسار خلفية الهيرو لتناسب الفولدر الجديد */
+            background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('/Users/mac/Downloads/remove-all-text-logos-and-any-black-elements-from-.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-[#fcfcfc] text-[#1a1a1a]">
+
+    <nav id="navbar" class="fixed w-full z-[100] transition-all duration-300 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-6">
+            <i class="fa-solid fa-bars cursor-pointer md:hidden text-xl"></i>
+            <div class="hidden md:flex gap-8 text-[10px] font-bold tracking-[0.3em] uppercase">
+                <a href="#" class="hover:text-gray-400 transition-colors">Shop</a>
+                <a href="#" class="hover:text-gray-400 transition-colors">Archive</a>
+            </div>
+        </div>
+        <h1 class="text-2xl font-black tracking-[-0.05em] uppercase italic font-serif">OUTLAW BRAND</h1>
+        <div class="flex items-center gap-5">
+            <i class="fa-solid fa-magnifying-glass cursor-pointer hidden sm:block"></i>
+            <div class="relative cursor-pointer group">
+                <i class="fa-solid fa-bag-shopping text-xl transition-transform group-hover:scale-110"></i>
+                <span class="absolute -top-1.5 -right-1.5 bg-black text-white text-[8px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-screen w-full flex items-center justify-center hero-image">
+        <div class="text-center text-white px-4">
+            <h2 class="text-6xl md:text-8xl font-black italic tracking-tighter mb-6">New collection soon</h2>
+            <button class="bg-black text-white px-10 py-4 font-bold text-sm tracking-widest hover:bg-gray-200 transition-all uppercase">
+                SHOP DOWN <i class="fa-solid fa-arrow-right mr-2"></i>
+            </button>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 py-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden bg-gray-100 mb-4">
+                    <img src="outlow/shirt1.png" class="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute top-4 right-4 bg-white px-2 py-1 text-[9px] font-black tracking-tighter">BEST SELLER</span>
+                </div>
+                <h3 class="text-[11px] font-bold tracking-wider text-gray-500 uppercase">T-SHIRT</h3>
+                <p class="text-sm font-black italic mt-1">550 EGP</p>
+                <a href="https://wa.me/201010478536?text=WELCOME OUTLAW BRAND" target="_blank" class="mt-4 block w-full bg-black text-white text-center py-3 text-[10px] font-bold tracking-widest hover:bg-gray-800 transition-colors uppercase">
+                    طلب عبر واتساب <i class="fa-brands fa-whatsapp ml-1"></i>
+                </a>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative overflow-hidden bg-gray-100 mb-4">
+                    <img src="outlow/shirt2.png" class="w-full h-[400px] object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute top-4 right-4 bg-black text-white px-2 py-1 text-[9px] font-black tracking-tighter">NEW</span>
+                </div>
+                <h3 class="text-[11px] font-bold tracking-wider text-gray-500 uppercase">T-SHIRT</h3>
+                <p class="text-sm font-black italic mt-1">550 EGP</p>
+                <a href="https://wa.me/201010478536?text=WELCOME OUTLAW BRAND" target="_blank" class="mt-4 block w-full bg-black text-white text-center py-3 text-[10px] font-bold tracking-widest hover:bg-gray-800 transition-colors uppercase">
+                    طلب عبر واتساب <i class="fa-brands fa-whatsapp ml-1"></i>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <a href="https://wa.me/201142542093" target="_blank" class="fixed bottom-6 left-6 bg-[#25d366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform z-[200]">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        window.onscroll = function() {
+            var nav = document.getElementById('navbar');
+            if (window.pageYOffset > 50) {
+                nav.classList.add("bg-white/80", "backdrop-blur-md", "border-b", "border-gray-100", "py-3");
+            } else {
+                nav.classList.remove("bg-white/80", "backdrop-blur-md", "border-b", "border-gray-100", "py-3");
+            }
+        };
+    </script>
+</body>
+</html>
